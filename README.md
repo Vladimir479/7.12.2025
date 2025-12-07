@@ -150,21 +150,12 @@ double factorial(int n) {
 double f(double x) {
     
     if (x < 1) {
-
-
-        //if (x == 2) {
-         //    log_error("Деление на ноль при x=2");
-         //    return -1.0;
-         //}
+    
         return (x * x - 4) / (x - 2);
     }
 
     else if (x >= 1 && x < PI / 2) {
-
-        // if (cos(x) == 0) {
-         //    log_error("Деление на ноль в cos(x)");
-         //    return -1.0;
-        // }
+    
         return (1.0 / cos(x)) - tan(x);
     }
     else if (x >= PI / 2) {
